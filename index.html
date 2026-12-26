@@ -152,6 +152,7 @@
 
         details.pub summary {
             cursor: pointer;
+            list-style: none;
             color: #4183c4;
             font-size: 15px;
         }
@@ -163,6 +164,10 @@
         details.pub[open] summary {
             color: #333;
             text-decoration: none;
+        }
+
+        details.pub summary::-webkit-details-marker {
+            display: none;
         }
 
         details.pub summary::before {
@@ -221,6 +226,7 @@
                 <div class="title">Software Developer, Agentic AI — Siemens, Saskatoon</div>
                 <p>Building agentic AI and GenAI features for custom IC verification.</p>
             </div>
+        </div>
         <div class="entry">
             <div class="timespan">2022 - 2024</div>
             <div class="ico"><div class="entry-dot"></div></div>
